@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" width="400" height="120">
+  <rect width="400" height="120" fill="#07130b"/>
+  <!-- Green solar ray square icon with panel tiles -->
+  <g transform="translate(20, 20)">
+    <rect x="0" y="0" width="80" height="80" rx="10" fill="#0d2818" stroke="#22c55e" stroke-width="2.5"/>
+    <!-- Solar panel tiles -->
+    <rect x="10" y="10" width="26" height="26" rx="2" fill="#1e3a29" stroke="#34d399" stroke-width="1"/>
+    <rect x="44" y="10" width="26" height="26" rx="2" fill="#1e3a29" stroke="#34d399" stroke-width="1"/>
+    <rect x="10" y="44" width="26" height="26" rx="2" fill="#1e3a29" stroke="#34d399" stroke-width="1"/>
+    <rect x="44" y="44" width="26" height="26" rx="2" fill="#1e3a29" stroke="#34d399" stroke-width="1"/>
+    <!-- Sun ray flare -->
+    <circle cx="40" cy="40" r="10" fill="#f5c518" opacity="0.9"/>
+  </g>
+  <!-- Text: SOLVIX RENEWABLE -->
+  <text x="120" y="60" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="900" fill="#ffffff" letter-spacing="2">SOLVIX</text>
+  <text x="120" y="85" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#22c55e" letter-spacing="4">RENEWABLE ENERGY</text>
+</svg>
+

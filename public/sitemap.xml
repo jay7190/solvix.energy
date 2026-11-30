@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Gujarati (Default) Home -->
+  <url>
+    <loc>https://solvix.energy/</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://solvix.energy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://solvix.energy/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solvix.energy/" />
+  </url>
+
+  <!-- English Home -->
+  <url>
+    <loc>https://solvix.energy/en/</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solvix.energy/en/" />
+    <xhtml:link rel="alternate" hreflang="gu" href="https://solvix.energy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solvix.energy/" />
+  </url>
+
+  <!-- Privacy Policy (Gujarati) -->
+  <url>
+    <loc>https://solvix.energy/privacy/</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://solvix.energy/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://solvix.energy/en/privacy/" />
+  </url>
+
+  <!-- Privacy Policy (English) -->
+  <url>
+    <loc>https://solvix.energy/en/privacy/</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solvix.energy/en/privacy/" />
+    <xhtml:link rel="alternate" hreflang="gu" href="https://solvix.energy/privacy/" />
+  </url>
+
+  <!-- Terms of Service (Gujarati) -->
+  <url>
+    <loc>https://solvix.energy/terms/</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://solvix.energy/terms/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://solvix.energy/en/terms/" />
+  </url>
+
+  <!-- Terms of Service (English) -->
+  <url>
+    <loc>https://solvix.energy/en/terms/</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solvix.energy/en/terms/" />
+    <xhtml:link rel="alternate" hreflang="gu" href="https://solvix.energy/terms/" />
+  </url>
+</urlset>
+
